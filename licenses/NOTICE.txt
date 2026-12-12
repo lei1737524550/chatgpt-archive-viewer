@@ -1,0 +1,24 @@
+ChatGPT Archive Viewer — third-party components
+
+Material Symbols Rounded and AndroidX/Jetpack Compose
+Copyright Google and the respective Android Open Source Project contributors.
+Apache License 2.0. Material Symbols source: https://github.com/google/material-design-icons
+Static icon variants are distributed as Android vector drawables.
+
+Roboto and Noto Sans SC
+Google Fonts. SIL Open Font License 1.1. See the font-specific OFL files.
+https://github.com/google/fonts/tree/main/ofl/roboto
+https://github.com/google/fonts/tree/main/ofl/notosanssc
+
+Kotlin and kotlinx.coroutines
+JetBrains and the Kotlin contributors. Apache License 2.0.
+
+CommonMark Java 0.24.0 including the GFM tables and strikethrough extensions
+BSD 2-Clause license. https://github.com/commonmark/commonmark-java
+See CommonMark-LICENSE.txt.
+
+JLaTeXMath-Android 0.2.0
+Android port by Dimitry Ivanov, based on JLaTeXMath.
+See GPL-2.0.txt and the upstream license/exception notice in JLaTeXMath-COPYING.txt.
+https://github.com/noties/jlatexmath-android
+Source archive: https://repo.maven.apache.org/maven2/ru/noties/jlatexmath-android/0.2.0/jlatexmath-android-0.2.0-sources.jar
